@@ -1,0 +1,21 @@
+# ── Core ASR ─────────────────────────────────────────────────────────────────
+openai-whisper>=20231117
+
+# ── Video / Image processing ──────────────────────────────────────────────────
+opencv-python>=4.8.0
+
+# ── OCR ───────────────────────────────────────────────────────────────────────
+pytesseract>=0.3.10
+
+# ── Text similarity ───────────────────────────────────────────────────────────
+rapidfuzz>=3.5.0          # fast fuzzy matching; falls back to difflib if absent
+
+# ── Audio backend used by Whisper ─────────────────────────────────────────────
+ffmpeg-python>=0.2.0      # Python bindings (ffmpeg binary must also be installed)
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# ── Optional: faster inference on GPU ─────────────────────────────────────────
+# torch>=2.0.0            # uncomment if CUDA GPU is available

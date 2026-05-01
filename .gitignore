@@ -1,0 +1,64 @@
+# ── Virtual Environment ───────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Tool Cache (ASR + OCR intermediate results) ───────────────────────────────
+.cache_*/
+*.cache
+
+# ── Report Outputs ────────────────────────────────────────────────────────────
+*_report.html
+sample_output/
+
+# ── Whisper Model Weights (downloaded automatically, large files) ─────────────
+*.pt
+~/.cache/whisper/
+
+# ── Video & Audio Files (don't commit test media) ────────────────────────────
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.flv
+*.wmv
+*.wav
+*.mp3
+*.aac
+*.flac
+
+# ── Test & Coverage ───────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Env vars / secrets ────────────────────────────────────────────────────────
+.env
+.env.*
+*.key
+venv
